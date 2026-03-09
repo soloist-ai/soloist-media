@@ -1,0 +1,19 @@
+app:
+  s3:
+    endpoint: ${S3_ENDPOINT}
+    access-key: ${S3_ACCESS_KEY}
+    secret-key: ${S3_SECRET_KEY}
+    bucket: ${S3_BUCKET}
+    cdn-url: ${S3_CDN_URL}
+
+server:
+  port: 8080
+
+spring:
+  grpc:
+    server:
+      port: 11003
+
+logging:
+  level:
+    com.soloist.media: INFO

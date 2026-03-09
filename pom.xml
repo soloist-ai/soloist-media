@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>4.0.3</version>
+  </parent>
+
+  <groupId>com.soloist</groupId>
+  <artifactId>soloist-media</artifactId>
+  <version>2.0.0</version>
+  <packaging>pom</packaging>
+
+  <modules>
+    <module>soloist-media-service</module>
+  </modules>
+
+  <properties>
+    <java.version>25</java.version>
+    <maven.compiler.source>${java.version}</maven.compiler.source>
+    <maven.compiler.target>${java.version}</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven-compliler.version>3.14.0</maven-compliler.version>
+
+    <!-- kotlin -->
+    <kotlin.version>2.3.10</kotlin.version>
+    <kotlin.code.style>official</kotlin.code.style>
+
+    <!-- mapstruct -->
+    <mapstruct.version>1.6.3</mapstruct.version>
+
+    <!-- soloist -->
+    <soloist-lib.version>2.1.3.1</soloist-lib.version>
+
+    <!-- aws -->
+    <aws-sdk.version>2.31.3</aws-sdk.version>
+
+    <!-- grpc -->
+    <spring-grpc.version>1.0.2</spring-grpc.version>
+
+    <!-- tests -->
+    <test-containers.version>1.21.3</test-containers.version>
+    <mockito-kotlin.version>5.1.0</mockito-kotlin.version>
+  </properties>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>org.springframework.grpc</groupId>
+        <artifactId>spring-grpc-dependencies</artifactId>
+        <version>${spring-grpc.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>
